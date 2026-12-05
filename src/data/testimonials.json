@@ -1,0 +1,67 @@
+[
+  {
+    "id": "anjali-shakya",
+    "name": "Anjali Shakya",
+    "prefix": "Ms.",
+    "role": "Herbal Product Customer",
+    "organization": "Trikhande Swaraya Herbs, Kathmandu",
+    "phone": "+977 98412XXXXX",
+    "category": "Herb Buyer",
+    "relationship": "Purchased Jatamansi Root Pack",
+    "initials": "AS",
+    "featured": true,
+    "quote": "Trikhande Swaraya provided authentic Jatamansi roots with clear sourcing information. The quality is excellent and I can feel the difference in my wellness routine. Their transparent about where the herbs come from."
+  },
+  {
+    "id": "prakash-gurung",
+    "name": "Prakash Gurung",
+    "prefix": "Mr.",
+    "role": "Wellness Entrepreneur",
+    "organization": "Trikhande Swaraya Herbs, Kathmandu",
+    "phone": "+977 98512XXXXX",
+    "category": "Herb Reseller",
+    "relationship": "Reselling Yarsagumba Collection",
+    "initials": "PG",
+    "featured": true,
+    "quote": "The Yarsagumba collection from Trikhande Swaraya is of premium quality. Their authentication process and careful handling of the rare fungus gave me confidence to sell in my store. Worth every penny."
+  },
+  {
+    "id": "sunita-poudel",
+    "name": "Sunita Poudel",
+    "prefix": "Ms.",
+    "role": "Ayurvedic Practitioner",
+    "organization": "Clinical Herbal Center, Chitwan",
+    "phone": "+977 98011XXXXX",
+    "category": "Herb Client",
+    "relationship": "Recommended Panchaule Extracts to Patients",
+    "initials": "SP",
+    "featured": true,
+    "quote": "As an Ayurvedic practitioner, I appreciate the quality and purity of Panchaule extracts from Trikhande Swaraya. The traditional preparation method and lack of additives makes it ideal for patient recommendations."
+  },
+  {
+    "id": "ramesh-sharma",
+    "name": "Ramesh Sharma",
+    "prefix": "Mr.",
+    "role": "Health Conscious Buyer",
+    "organization": "Kathmandu Wellness Club",
+    "phone": "+977 98560XXXXX",
+    "category": "Herb Enthusiast",
+    "relationship": "Regular customer of Kutki Powder",
+    "initials": "RS",
+    "featured": false,
+    "quote": "Kutki Powder from Trikhande Swaraya is finely ground and very potent. I've been using it for liver support and the results have been noticeable. Their lab testing gives me confidence in the product."
+  },
+  {
+    "id": "devi-ratna",
+    "name": "Devi Ratna",
+    "prefix": "Ms.",
+    "role": "Tea Shop Owner",
+    "organization": "Himalayan Tea House, Patan",
+    "phone": "+977 98760XXXXX",
+    "category": "Herb Retailer",
+    "relationship": "Stocking Herbal Tea Assortment",
+    "initials": "DR",
+    "featured": false,
+    "quote": "The Herbal Tea Assortment is our best-seller. Customers love the blend and the caffeine-free formula. Trikhande Swaraya supplies consistently and the packaging keeps the herbs fresh for a long time."
+  }
+]

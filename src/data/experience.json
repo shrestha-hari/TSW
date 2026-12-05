@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ts-phase-1",
+    "number": "01",
+    "role": "Premium Herb Sourcing from Nepal",
+    "company": "Trikhande Swaraya Herbs",
+    "location": "High-altitude Hills and Alpine Meadows",
+    "period": "Active Sourcing",
+    "type": "Premium Herb Collection",
+    "description": "Sourcing premium herbs including Jatamansi, Yarsagumba, and other alpine varieties from sustainable Nepalese hills and meadows with direct farmer partnerships.",
+    "highlights": [
+      "Direct partnerships with Himalayan herb collectors",
+      "Sustainable harvesting practices preserving ecosystem balance",
+      "Verification of authentic herb varieties and origins",
+      "Cold-chain maintenance from field to facility"
+    ],
+    "technologies": ["Sustainable Harvesting", "Origin Verification", "Field Mapping", "Cold Storage", "Quality Grading"]
+  },
+  {
+    "id": "ts-phase-2",
+    "number": "02",
+    "role": "Herb Processing & Quality Development",
+    "company": "Trikhande Swaraya Herbs",
+    "location": "Kathmandu Processing Facility",
+    "period": "Active Processing",
+    "type": "Herb Processing & Refinement",
+    "description": "Traditional and modern processing of raw herbs into premium powders, extracts, and finished products using time-tested methods and quality assurance.",
+    "highlights": [
+      "Traditional sun-drying and cleaning processes",
+      "Stone-ground powder production in small batches",
+      "Alcohol-free extraction methods for tinctures",
+      "Lab-tested purity and potency for every batch"
+    ],
+    "technologies": ["Traditional Drying", "Stone Grinding", "Extract Processing", "Quality Lab Testing"]
+  },
+  {
+    "id": "ts-phase-3",
+    "number": "03",
+    "role": "Herbal Product Development & Wellness",
+    "company": "Trikhande Swaraya Herbs",
+    "location": "Kathmandu and Nepal-wide",
+    "period": "Product Development",
+    "type": "Finished Herbal Wellness Products",
+    "description": "Developing and delivering finished herbal wellness products including teas, capsules, oils, and blended formulations for domestic and international markets.",
+    "highlights": [
+      "Five premium herbal tea blends launched",
+      "Organic certified powder and capsule products",
+      "Essential oil infusions from native herbs",
+      "Wellness-focused product formulations for daily use"
+    ],
+    "technologies": ["Tea Blending", "Capsule Formulation", "Oil Infusion", "Product Stability Testing"]
+  }
+]

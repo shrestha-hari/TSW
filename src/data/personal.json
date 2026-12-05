@@ -1,0 +1,38 @@
+{
+  "name": "Trikhande Swaraya Herbs",
+  "shortName": "Trikhande Swaraya",
+  "title": "Premium Herbs & Herbal Products from Nepal",
+  "tagline": "Authentic Nepalese herbs and herbal products directly from sustainable sources",
+  "bio": "Trikhande Swaraya assists herb enthusiasts and buyers in finding genuine Nepalese herbs and herbal products. We specialize in authentic Jatamansi, Yarsagumba, Panchaule, Kutki, Tulsi and other premium herbs sourced from sustainable farms and alpine meadows across Nepal. With our focus on ethical sourcing, quality purity, and traditional knowledge, we focus on safe and transparent herb transactions.",
+  "email": "shresthah987@gmail.com",
+  "secondaryEmail": "haribahadurshrestha566@gmail.com",
+  "phone": "9851068067 / 9861080943",
+  "location": "Kathmandu, Nepal",
+  "website": "https://trikhandeswaraya.com",
+  "youtube": "https://www.youtube.com/@HariShrestha4",
+  "facebook": "https://www.facebook.com/hari.shrestha.65666",
+  "tiktok": "https://www.tiktok.com/@shrestha_h111",
+  "instagram": "https://www.instagram.com/shrestha366",
+  "github": "https://github.com/shrestha-hari",
+  "avatar": "./images/herbs/banner.webp",
+  "resumeUrl": "./images/herbs/banner.webp",
+  "education": {
+    "degree": "Herb Sourcing & Quality Assurance",
+    "institution": "Field Herb Collection, Processing and Quality Support",
+    "period": "Active Herb Advisory",
+    "courses": [
+      "Sustainable Herb Collection (Hills)",
+      "Traditional Processing Methods",
+      "Quality Purity Testing and Certification",
+      "Field Herb Identification and Harvest",
+      "Organic Farm Verification",
+      "Herbal Product Formulation Basics"
+    ]
+  },
+  "stats": [
+    { "label": "Verified Herbs", "value": "Jatamansi & Yarsagumba", "unit": "Nepal" },
+    { "label": "Regional Herbs", "value": "Panchaule & Kutki", "unit": "Himalayan" },
+    { "label": "Herbal Teas", "value": "5 blends available", "unit": "Popular" },
+    { "label": "Head Office", "value": "Kathmandu", "unit": "Central" }
+  ]
+}

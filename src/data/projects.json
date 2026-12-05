@@ -1,0 +1,170 @@
+[
+  {
+    "id": "jatamansi-hills",
+    "number": "01",
+    "title": "Jatamansi Premium Roots",
+    "category": "Premium Herbal Roots",
+    "tagline": "Authentic Jatamansi roots sourced from high-altitude Nepal hills",
+    "description": "Premium quality Jatamansi (Nardostachys jatamansi) roots carefully harvested from sustainable Himalayan farms. Known for its aromatic properties and traditional medicinal value.",
+    "overview": "Jatamansi is a highly prized herb in Nepal, grown at elevations of 3,000-4,000 meters. Our roots are ethically collected and naturally sun-dried to preserve active compounds.",
+    "pipeline": [
+      "Sustainable hillside harvesting",
+      "Natural sun-drying process",
+      "Quality grading and sorting",
+      "Secure packaging for potency preservation"
+    ],
+    "metrics": [
+      "Source: Himalayan elevations 3K-4K meters",
+      "Purity: 100% natural & organic",
+      "Grade: Premium medicinal grade",
+      "Harvest: Seasonal and ethical"
+    ],
+    "tags": ["Jatamansi, Himalayan", "Medicinal root", "Organic", "High-altitude"],
+    "image": "images/herbs/jatamansi.webp",
+    "liveUrl": "#herb-details",
+    "featured": true,
+    "location": "High-altitude Nepal hills",
+    "price": "NPR 2,500 / Kg",
+    "status": "In Stock"
+  },
+  {
+    "id": "yarsagumba-collection",
+    "number": "02",
+    "title": "Yarsagumba Premium Collection",
+    "category": "Exquisite Natural Fungi",
+    "tagline": "Hand-collected Yarsagumba from Nepalese meadows",
+    "description": "Premium Cordyceps sinensis (Yarsagumba) collected from clean meadows of the Himalayas. Valued for its energy-boosting and adaptogenic properties in traditional medicine.",
+    "overview": "Yarsagumba (caterpillar fungus) is a rare and valuable natural product found in Nepal's alpine grasslands. Each collection is hand-picked with traditional knowledge and sustainable practices.",
+    "pipeline": [
+      "Alpine meadow collection",
+      "Traditional cleaning process",
+      "Quality authentication",
+      "Cold-storage preservation"
+    ],
+    "metrics": [
+      "Origin: Above 4,000 meters",
+      "Type: Natural caterpillar fungus",
+      "Authenticity: Field-verified",
+      "Storage: Cold-sealed packs"
+    ],
+    "tags": ["Yarsagumba, Cordyceps", "Rare fungus", "Alpine", "Traditional"],
+    "image": "images/herbs/yarsagumba.webp",
+    "liveUrl": "#herb-details",
+    "featured": true,
+    "location": "Alpine meadows, Nepal",
+    "price": "NPR 1,20,000 / Kg",
+    "status": "Limited Stock"
+  },
+  {
+    "id": "panchaule-extracts",
+    "number": "03",
+    "title": "Panchaule Herbal Extracts",
+    "category": "Traditional Herbal Extracts",
+    "tagline": "Pure Panchaule (Trichosanthes root) extracts and products",
+    "description": "Pure Panchaule root extracts processed using traditional methods. Known for digestive benefits and immune system support in Ayurvedic practice.",
+    "overview": "Panchaule (Trichosanthes kirilowii) is a valued herb in Nepali and Ayurvedic medicine. Our extracts are prepared using time-tested methods without chemical additives.",
+    "pipeline": [
+      "Wild collection from native forests",
+      "Traditional decoction process",
+      "Concentrated extraction",
+      "Hermetically sealed bottling"
+    ],
+    "metrics": [
+      "Source: Native Nepal forests",
+      "Form: Liquid extract",
+      "Strength: 1:3 concentration",
+      "Preservation: Alcohol-free options"
+    ],
+    "tags": ["Panchaule, Trichosanthes", "Ayurvedic extract", "Digestive", "Immune"],
+    "image": "images/herbs/panchaule.webp",
+    "liveUrl": "#herb-details",
+    "featured": false,
+    "location": "Terai and forest regions",
+    "price": "NPR 3,200 / Bottle",
+    "status": "Available"
+  },
+  {
+    "id": "kutki-power",
+    "number": "04",
+    "title": "Kutki Liver Support",
+    "category": "Organic Herbal Powders",
+    "tagline": "Premium Kutki (Picrorhiza kurroa) powder for liver health",
+    "description": "100% organic Kutki powder sourced from clean Himalayan farms. Traditionally used for liver detoxification and digestive support.",
+    "overview": "Kutki (Picrorhiza kurroa) is a bitter herb native to the Himalayas. Our powder is freshly ground in small batches to maintain maximum potency and freshness.",
+    "pipeline": [
+      "Himalayan farm sourcing",
+      "Sun-drying and cleaning",
+      "Traditional stone-grinding",
+      "Airtight packaging"
+    ],
+    "metrics": [
+      "Source: Himalayan organic farms",
+      "Form: Fine powder",
+      "Testing: Lab-verified purity",
+      "Shelf-life: 18 months"
+    ],
+    "tags": ["Kutki, Picrorhiza", "Liver support", "Organic", "Himalayan"],
+    "image": "images/herbs/kutki.webp",
+    "liveUrl": "#herb-details",
+    "featured": true,
+    "location": "Himalayan regions",
+    "price": "NPR 1,800 / 100g",
+    "status": "In Stock"
+  },
+  {
+    "id": "herbal-tea-assortment",
+    "number": "05",
+    "title": "Himalayan Herbal Tea Assortment",
+    "category": "Herbal Infusions",
+    "tagline": "Blend of 5 premium Nepalese herbs in convenient tea packs",
+    "description": "Artisanal blend of five premium Nepalese herbs including Tulsi, Lemongrass, and Ginger. Caffeine-free and designed for daily wellness.",
+    "overview": "Our herbal tea assortment combines the best of Nepal's native herbs for a flavorful and healthful daily ritual. Each blend is crafted for specific wellness benefits.",
+    "pipeline": [
+      "Herb selection from certified farms",
+      "Herb blending and packaging",
+      "Quality control checks",
+      "Freshness-sealed pouches"
+    ],
+    "metrics": [
+      "Blend: 5 premium herbs",
+      "Caffeine: Free",
+      "Pack size: 20 tea bags",
+      "Shelf-life: 12 months"
+    ],
+    "tags": ["Herbal tea", "Wellness blend", "Caffeine-free", "Nepal herbs"],
+    "image": "images/herbs/tea-assortment.webp",
+    "liveUrl": "#herb-details",
+    "featured": true,
+    "location": "Kathmandu valley",
+    "price": "NPR 1,200 / Pack",
+    "status": "Best Seller"
+  },
+  {
+    "id": "tulsi-premium",
+    "number": "06",
+    "title": "Premium Tulsi Holy Basil",
+    "category": "Sacred Herbal Leaves",
+    "tagline": "Sacred Tulsi (Holy Basil) cultivated in Kathmandu valley",
+    "description": "Premium quality Tulsi leaves grown using organic methods in the Kathmandu valley. Revered in Nepali culture for its spiritual and health properties.",
+    "overview": "Tulsi (Ocimum sanctum) is considered sacred in Nepali tradition. Our leaves are hand-picked at peak potency and naturally sun-dried to preserve essential oils and active compounds.",
+    "pipeline": [
+      "Organic cultivation",
+      "Hand-harvesting at peak",
+      "Natural sun-drying",
+      "Quality grading"
+    ],
+    "metrics": [
+      "Source: Kathmandu valley organic farms",
+      "Form: Whole dried leaves",
+      "Testing: Pesticide-free",
+      "Potency: Essential oil preserved"
+    ],
+    "tags": ["Tulsi, Holy Basil", "Organic", "Sacred", "Kathmandu"],
+    "image": "images/herbs/tulsi.webp",
+    "liveUrl": "#herb-details",
+    "featured": true,
+    "location": "Kathmandu valley",
+    "price": "NPR 800 / 50g",
+    "status": "In Stock"
+  }
+]

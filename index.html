@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="./favicon-96x96.png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#166534" />
+  <title>Trikhande Swaraya | Premium Herbs & Herbal Products from Nepal</title>
+  <meta name="description"
+    content="Trikhande Swaraya: Premium Nepalese herbs and herbal products. Sustainably sourced Jatamansi, Yarsagumba, Panchaule, Kutki, Tulsi and more with verified organic origins and lab-tested purity." />
+  <meta name="author" content="Trikhande Swaraya" />
+  <meta name="keywords"
+    content="Trikhande Swaraya, Nepalese herbs, Jatamansi, Yarsagumba, Panchaule, Kutki, Tulsi, Himalayan herbal tea, buy herbs Nepal, organic herbs Kathmandu, herbal products Nepal" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://trikhandeswaraya.com/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://trikhandeswaraya.com/" />
+  <meta property="og:title" content="Trikhande Swaraya | Premium Herbs & Herbal Products from Nepal" />
+  <meta property="og:description"
+    content="Premium Nepalese herbs and herbal products, sustainably sourced from Himalayan hills and Terai forests with verified organic origins and lab-tested purity." />
+  <meta property="og:image" content="https://trikhandeswaraya.com/images/herbs/banner.webp" />
+
+  <!-- Twitter / X -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="Trikhande Swaraya | Premium Herbs & Herbal Products from Nepal" />
+  <meta property="twitter:description"
+    content="Premium Nepalese herbs and herbal products, sustainably sourced from Himalayan hills and Terai forests with verified organic origins and lab-tested purity." />
+  <meta property="twitter:image" content="https://trikhandeswaraya.com/images/herbs/banner.webp" />
+
+  <!-- Google Fonts: Manrope (Headings), Inter (Body), JetBrains Mono (Code/Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Instant Theme Initializer to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('mer_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var isDark = stored === 'dark' || (!stored && prefersDark);
+        if (isDark) {
+          document.documentElement.classList.add('dark');
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- SPA fallback decode script for static host redirects with graceful error handling -->
+  <script>
+    (function (l) {
+      try {
+        if (l.search && l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function (s) {
+            return s.replace(/~and~/g, '&')
+          }).join('?');
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, null,
+              l.pathname.slice(0, -1) + decoded + l.hash
+            );
+          } else {
+            l.hash = '#' + decoded;
+          }
+        }
+      } catch (err) {
+        console.warn('[SPA Redirect] Navigation fallback:', err);
+      }
+    }(window.location))
+  </script>
+</head>
+
+<body class="bg-[#FAFAF9] dark:bg-[#090D16] text-[#111827] dark:text-[#F9FAFB] antialiased selection:bg-[#DCFCE7] selection:text-[#166534] dark:selection:bg-[#14532D] dark:selection:text-[#86EFAC] transition-colors duration-200">
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
